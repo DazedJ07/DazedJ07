@@ -1,24 +1,4 @@
-<h1 align="center">Hi 👋, I'm Jian Medina</h1>
-<h3 align="center">First-Year BSIT Student | Agentic Coding & Web Developer | Aspiring DevOps & Cloud Engineer</h3>
 
-<p align="center">
-  <em>Building intelligent web applications and scalable cloud solutions from the Philippines 🇵🇭</em>
-</p>
-
----
-
-### 👨‍💻 About Me
-
-I am a first-year **Bachelor of Science in Information Technology (BSIT)** student based in the Philippines with a strong focus on modern software engineering, automation, and cloud infrastructure. 
-
-* 🤖 **Agentic Coding & Web Development:** I specialize in leveraging AI-assisted and agentic coding workflows to architect, build, and deploy responsive full-stack web applications efficiently.
-* ☕ **Application Development:** Experienced in building foundational object-oriented applications using **Java**, alongside modern JavaScript/TypeScript frameworks.
-* ☁️ **Future Focus:** Currently expanding my knowledge in cloud architecture, CI/CD pipelines, and infrastructure automation as I work toward becoming a **DevOps & Cloud Engineer**.
-* 🌱 **Currently Learning:** Cloud-native deployments across AWS, Azure, and GCP, containerization, and system administration.
-
----
-
-### 🌐 Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/jian-medina-38b91b31a" target="_blank" rel="noreferrer">
@@ -34,7 +14,6 @@ I am a first-year **Bachelor of Science in Information Technology (BSIT)** stude
 
 ---
 
-### 🛠️ Languages & Tech Stack
 
 #### **Cloud, DevOps & Version Control**
 <p align="left">
